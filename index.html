@@ -1,0 +1,187 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskMaster | To-Do List Application</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+   <nav class="navbar">
+        <div class="logo">
+            <h2>TaskMaster</h2>
+        </div>
+
+       <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Organize Your Daily Tasks with TaskMaster</h1>
+        <p>
+            Stay productive and never miss an important task.
+            TaskMaster helps you manage your daily work in a simple and efficient way.
+        </p>
+
+        <a href="#tasks" class="btn">Get Started</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/task.png" alt="Task Management">
+    </div>
+</section>
+
+<section id="features" class="features">
+
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <h3><i class="fa-solid fa-list-check"></i>
+                Easy Task Management
+            </h3>
+            <p>Create and organize your daily tasks quickly and easily.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3><i class="fa-solid fa-bolt">
+            </i> Fast Performance
+        </h3>
+            <p>Lightweight application with smooth user experience.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3><i class="fa-solid fa-mobile-screen-button">
+
+            </i> Responsive Design
+        </h3>
+            <p>Works perfectly on desktop, tablet and mobile devices.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>
+                <i class="fa-solid fa-circle-check"></i>
+                 Simple Interface
+                </h3>
+            <p>Clean and beginner-friendly interface for better productivity.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tasks" class="tasks">
+
+    <h2>Task Manager</h2>
+
+    <div class="task-container">
+
+        <div class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task"
+            >
+
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+           <label for="dueDate">Due Date</label>
+            <input type="date" id="dueDate">
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+        </div>
+
+        <div class="task-list">
+
+            <ul id="taskList">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message"
+            required>
+        </textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<footer class="footer">
+
+    <h3>TaskMaster</h3>
+
+    <p>
+        Organize your work efficiently with our Task Management Application.
+    </p>
+
+    <p>
+        © 2026 TaskMaster | Made by Amit
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
